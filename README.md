@@ -1,4 +1,4 @@
-# CursorChaos 
+# CursorTroll
 
 Es un experimento visual interactivo desarrollado en **Python** que utiliza **Tkinter** para renderizar animaciones en pantalla completa. 
 Es una mezcla entre **simulación de partículas**, **efectos visuales**, **screensaver interactivo** y **caos controlado**.
